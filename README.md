@@ -1,4 +1,4 @@
- 📱 Google Play Store Uygulama Analizi
+Google Play Store Uygulama Analizi
 Proje Hakkında:
 Bu proje, Google Play Store veri seti üzerinde yaptığım ilk veri analizi çalışmasıdır.
 Amacım Python ve Pandas kullanarak veri temizleme, veriyi inceleme ve grafikler oluşturmayı öğrenmekti. Bu çalışma sayesinde farklı kategorilerdeki uygulamaları karşılaştırmayı ve veri analizi sürecini uygulamalı olarak deneyimledim.
@@ -13,7 +13,7 @@ Kullanılan Teknolojiler
 
 Veri Seti
 
-Bu projede Kaggle'da bulunan **Google Play Store Apps** veri seti kullanılmıştır.
+Bu projede Kaggle'da bulunan Google Play Store Apps veri seti kullanılmıştır.
 
 Veri setinde:
 
@@ -39,7 +39,7 @@ Bu projede aşağıdaki analizler yapılmıştır.
 
  Proje Çıktıları
 
-Projede oluşturulan grafikler **images** klasörü içerisinde bulunmaktadır.
+Projede oluşturulan grafikler images klasörü içerisinde bulunmaktadır.
 
 Bu Projede Öğrendiklerim
 
